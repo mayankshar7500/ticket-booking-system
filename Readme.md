@@ -1,6 +1,6 @@
-# IRCTC Train Booking System (Java CLI)
+# Train Booking System (Java CLI)
 
-A console-based railway ticket booking application built in Java and Gradle. It simulates core IRCTC features including user authentication with BCrypt password hashing, train route searching, seat matrix visualization, and ticket management backed by local JSON storage.
+A console-based railway ticket booking application built in Java and Gradle. It simulates core booking features including user authentication with BCrypt password hashing, train route searching, seat matrix visualization, and ticket management backed by local JSON storage.
 
 ---
 
